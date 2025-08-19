@@ -14,19 +14,19 @@ const Navbar = () => {
           PORTFO<span>LIO</span>
         </div>
         <div className={styles.menu}>
-          <Link href="#text" className="homes">
+          <Link href="/home" className="homes">
             Home
           </Link>
-          <Link href="#about" className="abouts">
+          <Link href="/about" className="abouts">
             AboutMe
           </Link>
-          <Link href="#skills" className="skillss">
+          <Link href="/skills" className="skillss">
             Skills
           </Link>
-          <Link href="#services" className="servicess">
+          <Link href="/services" className="servicess">
             Projects
           </Link>
-          <Link href="#contact" className="contactss">
+          <Link href="/contact" className="contactss">
             Contact
           </Link>
           <button
